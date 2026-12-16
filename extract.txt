@@ -1,0 +1,6 @@
+Extraction Method (GA6 Q2 - The Chart Without a CSV):
+1. Poll the GA6 assignment page hourly until Q2 ("The chart without a CSV") transitions to "Open now" and displays the "Open your chart" button.
+2. Open the interactive chart page in an authenticated browser session.
+3. Read the displayed assignment ID ("b14bbfc8ae4af59536e0a813") and inspect/hover each of the 12 data points (D01 through D12) on the chart to record the exact whole-dollar revenue integers.
+4. Write report.json with {"assignment": "<id>", "values": {"D01": ..., ..., "D12": ...}}, along with README.md and extract.txt.
+5. Commit all three files to a public GitHub repository and submit the commit permalink to report.json.
